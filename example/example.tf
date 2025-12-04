@@ -7,7 +7,7 @@ module "lightsail" {
   environment          = "test"
   name                 = "lightsail"
   label_order          = ["name", "environment"]
-  public_key           = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFoLb9ZYPCUIMtIWkT9rJUlIdJiw2VZ3C4V6LL+1Rrsa roshan@roshan"
+  public_key           = "ssh-ed25519 AAAAC3Nzaxxxxxxxxxxxxxxxxxxxxxxxx4V6LL+1Rrsa roshan@roshan"
   use_default_key_pair = true
   instance_count       = 1
   user_data            = file("${path.module}/lightsail.sh")
